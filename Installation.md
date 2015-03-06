@@ -13,7 +13,7 @@ Before starting make sure you have :
 ```plain
 svn checkout svn://scm.gforge.inria.fr/svnroot/virtualenaction/release
 cd release/bot/brainnybot
-cp Script/* .
+cp Scripts/* .
 sh create-bot.sh /an/absolue/path/to/the/new/bot
 ```
 
