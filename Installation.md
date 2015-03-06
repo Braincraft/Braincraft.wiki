@@ -17,7 +17,7 @@ cp Scripts/* .
 sh create-bot.sh /an/absolue/path/to/the/new/bot
 ```
 
-Replace `uname -i` by `uname -a` line 23 in the file `src/GUI/GUIScript.pro`. Comment line 31 in `src/console/main.cpp`. Replace in the file `src/GUI/Makefile` : `/an/absolue/path/to/the/new/bot/braincode` with `/an/absolue/path/to/the/new/bot/Bot/braincode` (line 16).
+Replace `uname -i` by `uname -a` line 23 in the file `src/GUI/GUIScript.pro`. Comment line 31 in `src/console/main.cpp`. Replace in the file `src/GUI/Makefile` all the occurrences of `/an/absolue/path/to/the/new/bot` with `/an/absolue/path/to/the/new/bot/Bot`.
 
 ```plain
 cd ../..
