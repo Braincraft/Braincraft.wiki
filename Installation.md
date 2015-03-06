@@ -35,5 +35,4 @@ git clone https://github.com/Braincraft/Braincraft.git braincode
 cd 
 make
 ```
-
-build/UI 127.0.0.1 25561 mnemosyne
+You can now run : `./build/Bot 127.0.0.1 25561 mnemosyne`
